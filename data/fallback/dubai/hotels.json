@@ -1,0 +1,48 @@
+{
+  "city": "Dubai",
+  "checkin_date": "2025-03-15",
+  "checkout_date": "2025-03-22",
+  "options": [
+    {
+      "name": "Rove Downtown Dubai",
+      "star_rating": 3,
+      "price_per_night": 70.0,
+      "total_cost": 490.0,
+      "currency": "USD",
+      "location": "Downtown Dubai, near Dubai Mall",
+      "amenities": ["wifi", "pool", "gym"],
+      "data_source": "mock"
+    },
+    {
+      "name": "Hilton Dubai Jumeirah",
+      "star_rating": 4,
+      "price_per_night": 155.0,
+      "total_cost": 1085.0,
+      "currency": "USD",
+      "location": "JBR Walk, Dubai Marina",
+      "amenities": ["wifi", "pool", "beach", "restaurant", "gym"],
+      "data_source": "mock"
+    },
+    {
+      "name": "Atlantis The Palm",
+      "star_rating": 5,
+      "price_per_night": 350.0,
+      "total_cost": 2450.0,
+      "currency": "USD",
+      "location": "Palm Jumeirah",
+      "amenities": ["wifi", "pool", "beach", "waterpark", "spa", "restaurant", "gym"],
+      "data_source": "mock"
+    },
+    {
+      "name": "Premier Inn Dubai Al Jaddaf",
+      "star_rating": 2,
+      "price_per_night": 42.0,
+      "total_cost": 294.0,
+      "currency": "USD",
+      "location": "Al Jaddaf, near Dubai Creek",
+      "amenities": ["wifi", "restaurant"],
+      "data_source": "mock"
+    }
+  ],
+  "data_source": "mock"
+}

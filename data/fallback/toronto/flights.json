@@ -1,0 +1,49 @@
+{
+  "origin": "JFK",
+  "destination": "Toronto",
+  "departure_date": "2025-03-15",
+  "return_date": "2025-03-22",
+  "options": [
+    {
+      "airline": "Air Canada",
+      "departure_time": "2025-03-15T08:00:00+00:00",
+      "arrival_time": "2025-03-15T09:30:00+00:00",
+      "price": 285.0,
+      "currency": "USD",
+      "stops": 0,
+      "duration_minutes": 90,
+      "data_source": "mock"
+    },
+    {
+      "airline": "WestJet",
+      "departure_time": "2025-03-15T12:30:00+00:00",
+      "arrival_time": "2025-03-15T14:00:00+00:00",
+      "price": 215.0,
+      "currency": "USD",
+      "stops": 0,
+      "duration_minutes": 90,
+      "data_source": "mock"
+    },
+    {
+      "airline": "United Airlines",
+      "departure_time": "2025-03-15T06:00:00+00:00",
+      "arrival_time": "2025-03-15T09:45:00+00:00",
+      "price": 178.0,
+      "currency": "USD",
+      "stops": 1,
+      "duration_minutes": 225,
+      "data_source": "mock"
+    },
+    {
+      "airline": "Porter Airlines",
+      "departure_time": "2025-03-15T17:00:00+00:00",
+      "arrival_time": "2025-03-15T18:20:00+00:00",
+      "price": 310.0,
+      "currency": "USD",
+      "stops": 0,
+      "duration_minutes": 80,
+      "data_source": "mock"
+    }
+  ],
+  "data_source": "mock"
+}

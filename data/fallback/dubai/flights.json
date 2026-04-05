@@ -1,0 +1,49 @@
+{
+  "origin": "JFK",
+  "destination": "Dubai",
+  "departure_date": "2025-03-15",
+  "return_date": "2025-03-22",
+  "options": [
+    {
+      "airline": "Emirates",
+      "departure_time": "2025-03-15T22:00:00+00:00",
+      "arrival_time": "2025-03-16T10:30:00+00:00",
+      "price": 680.0,
+      "currency": "USD",
+      "stops": 0,
+      "duration_minutes": 750,
+      "data_source": "mock"
+    },
+    {
+      "airline": "Turkish Airlines",
+      "departure_time": "2025-03-15T18:00:00+00:00",
+      "arrival_time": "2025-03-16T12:00:00+00:00",
+      "price": 520.0,
+      "currency": "USD",
+      "stops": 1,
+      "duration_minutes": 1080,
+      "data_source": "mock"
+    },
+    {
+      "airline": "Qatar Airways",
+      "departure_time": "2025-03-15T20:30:00+00:00",
+      "arrival_time": "2025-03-16T13:45:00+00:00",
+      "price": 590.0,
+      "currency": "USD",
+      "stops": 1,
+      "duration_minutes": 1035,
+      "data_source": "mock"
+    },
+    {
+      "airline": "Etihad Airways",
+      "departure_time": "2025-03-15T23:30:00+00:00",
+      "arrival_time": "2025-03-16T11:00:00+00:00",
+      "price": 640.0,
+      "currency": "USD",
+      "stops": 0,
+      "duration_minutes": 690,
+      "data_source": "mock"
+    }
+  ],
+  "data_source": "mock"
+}

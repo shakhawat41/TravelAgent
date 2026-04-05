@@ -1,0 +1,30 @@
+{
+  "city": "Toronto",
+  "options": [
+    {
+      "mode": "public_transport",
+      "estimated_daily_cost": 10.0,
+      "description": "TTC day pass covers subway, buses, and streetcars",
+      "airport_transfer_cost": 12.0,
+      "currency": "USD",
+      "data_source": "mock"
+    },
+    {
+      "mode": "taxi",
+      "estimated_daily_cost": 45.0,
+      "description": "Metered taxis and Uber/Lyft widely available",
+      "airport_transfer_cost": 50.0,
+      "currency": "USD",
+      "data_source": "mock"
+    },
+    {
+      "mode": "rental_car",
+      "estimated_daily_cost": 55.0,
+      "description": "Economy car rental plus $25/day downtown parking",
+      "airport_transfer_cost": 0.0,
+      "currency": "USD",
+      "data_source": "mock"
+    }
+  ],
+  "data_source": "mock"
+}

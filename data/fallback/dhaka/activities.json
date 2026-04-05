@@ -1,0 +1,42 @@
+{
+  "city": "Dhaka",
+  "interests": ["history", "culture", "architecture"],
+  "activities": [
+    {
+      "name": "Lalbagh Fort",
+      "estimated_cost": 2.0,
+      "duration_hours": 2.0,
+      "category": "history",
+      "data_source": "mock"
+    },
+    {
+      "name": "Ahsan Manzil (Pink Palace Museum)",
+      "estimated_cost": 1.0,
+      "duration_hours": 1.5,
+      "category": "museum",
+      "data_source": "mock"
+    },
+    {
+      "name": "Sadarghat River Port Boat Ride",
+      "estimated_cost": 1.5,
+      "duration_hours": 1.5,
+      "category": "culture",
+      "data_source": "mock"
+    },
+    {
+      "name": "Old Dhaka Walking Tour (Shankhari Bazar & Star Mosque)",
+      "estimated_cost": 5.0,
+      "duration_hours": 3.0,
+      "category": "history",
+      "data_source": "mock"
+    },
+    {
+      "name": "National Parliament House (Jatiya Sangsad Bhaban)",
+      "estimated_cost": 0.0,
+      "duration_hours": 1.0,
+      "category": "architecture",
+      "data_source": "mock"
+    }
+  ],
+  "data_source": "mock"
+}

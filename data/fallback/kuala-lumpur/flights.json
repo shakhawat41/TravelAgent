@@ -1,0 +1,49 @@
+{
+  "origin": "JFK",
+  "destination": "Kuala Lumpur",
+  "departure_date": "2025-03-15",
+  "return_date": "2025-03-22",
+  "options": [
+    {
+      "airline": "Malaysia Airlines",
+      "departure_time": "2025-03-15T23:00:00+00:00",
+      "arrival_time": "2025-03-17T05:30:00+00:00",
+      "price": 720.0,
+      "currency": "USD",
+      "stops": 1,
+      "duration_minutes": 1830,
+      "data_source": "mock"
+    },
+    {
+      "airline": "Singapore Airlines",
+      "departure_time": "2025-03-15T22:00:00+00:00",
+      "arrival_time": "2025-03-17T06:00:00+00:00",
+      "price": 810.0,
+      "currency": "USD",
+      "stops": 1,
+      "duration_minutes": 1920,
+      "data_source": "mock"
+    },
+    {
+      "airline": "Cathay Pacific",
+      "departure_time": "2025-03-15T01:00:00+00:00",
+      "arrival_time": "2025-03-16T13:00:00+00:00",
+      "price": 650.0,
+      "currency": "USD",
+      "stops": 1,
+      "duration_minutes": 2160,
+      "data_source": "mock"
+    },
+    {
+      "airline": "Turkish Airlines",
+      "departure_time": "2025-03-15T19:00:00+00:00",
+      "arrival_time": "2025-03-17T04:00:00+00:00",
+      "price": 580.0,
+      "currency": "USD",
+      "stops": 1,
+      "duration_minutes": 1980,
+      "data_source": "mock"
+    }
+  ],
+  "data_source": "mock"
+}

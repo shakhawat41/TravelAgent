@@ -1,0 +1,17 @@
+[project]
+name = "multi-agent-ollama-platform"
+version = "0.1.0"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
+filterwarnings = [
+    "error::DeprecationWarning",
+    # Third-party: chromadb uses deprecated asyncio.iscoroutinefunction (Python 3.14+)
+    "ignore:'asyncio.iscoroutinefunction' is deprecated:DeprecationWarning:chromadb",
+    # Third-party: pydantic uses deprecated datetime.utcnow internally in some codepaths
+    "ignore:datetime.datetime.utcnow:DeprecationWarning:pydantic",
+    # Third-party: langchain_core Pydantic V1 compatibility warning on Python 3.14+
+    "ignore:Core Pydantic V1 functionality:UserWarning:langchain_core",
+]

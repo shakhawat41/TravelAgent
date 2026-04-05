@@ -1,0 +1,30 @@
+{
+  "city": "Dhaka",
+  "options": [
+    {
+      "mode": "public_transport",
+      "estimated_daily_cost": 2.0,
+      "description": "Buses, CNG auto-rickshaws, and new Metro Rail Line 6",
+      "airport_transfer_cost": 8.0,
+      "currency": "USD",
+      "data_source": "mock"
+    },
+    {
+      "mode": "taxi",
+      "estimated_daily_cost": 12.0,
+      "description": "Pathao and Uber ride-hailing, CNG auto-rickshaws",
+      "airport_transfer_cost": 10.0,
+      "currency": "USD",
+      "data_source": "mock"
+    },
+    {
+      "mode": "rental_car",
+      "estimated_daily_cost": 35.0,
+      "description": "Car with driver recommended due to extreme traffic congestion",
+      "airport_transfer_cost": 0.0,
+      "currency": "USD",
+      "data_source": "mock"
+    }
+  ],
+  "data_source": "mock"
+}

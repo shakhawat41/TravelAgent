@@ -1,0 +1,67 @@
+platform:
+  name: "my-platform"
+
+ollama:
+  base_url: "http://ollama:11434"
+
+memory:
+  db_host: "postgres"
+  db_port: 5432
+  db_name: "platform"
+  db_user: "platform"
+  db_password: "platform"
+  pool_min_size: 2
+  pool_max_size: 10
+  token_limit: 4096
+
+rag:
+  embedding_model: "all-MiniLM-L6-v2"
+  vector_db_path: "./data/chroma"
+  top_k: 5
+  similarity_threshold: 0.7
+
+web:
+  timeout: 10.0
+  rate_limit: 1.0
+  search_api_key: null
+
+training:
+  output_dir: "./models"
+  default_config:
+    learning_rate: 0.00002
+    epochs: 3
+    batch_size: 4
+    lora_rank: 16
+
+agents:
+  - agent_id: "researcher"
+    role: "research"
+    system_prompt: "You are a research assistant. Use web search and RAG to find accurate, well-sourced information."
+    model: "llama3"
+    tools: ["web", "rag"]
+    inference_params:
+      temperature: 0.7
+      top_p: 0.9
+      max_tokens: 2048
+    timeout: 30.0
+    max_retries: 3
+
+  - agent_id: "summarizer"
+    role: "summarize"
+    system_prompt: "You are a summarization specialist. Condense information into clear, concise summaries."
+    model: "llama3"
+    tools: ["rag"]
+    inference_params:
+      temperature: 0.3
+      top_p: 0.9
+      max_tokens: 1024
+    timeout: 30.0
+    max_retries: 3
+
+workflows:
+  - name: "research-and-summarize"
+    steps:
+      - agent_id: "researcher"
+        pattern: "sequential"
+      - agent_id: "summarizer"
+        pattern: "sequential"

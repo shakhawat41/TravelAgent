@@ -1,0 +1,18 @@
+{
+  "city": "Dhaka",
+  "currency": "USD",
+  "daily_estimates": {
+    "budget": 5.0,
+    "moderate": 15.0,
+    "premium": 35.0
+  },
+  "sample_prices": [
+    {"item": "Street food biryani", "price": 1.5},
+    {"item": "Local restaurant meal", "price": 2.5},
+    {"item": "Casual restaurant lunch", "price": 5.0},
+    {"item": "Mid-range dinner", "price": 10.0},
+    {"item": "Hotel restaurant dinner", "price": 25.0},
+    {"item": "Tea (cha)", "price": 0.2}
+  ],
+  "data_source": "mock"
+}

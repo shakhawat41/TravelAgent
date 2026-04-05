@@ -1,0 +1,42 @@
+{
+  "city": "Dubai",
+  "interests": ["adventure", "shopping", "culture", "beach"],
+  "activities": [
+    {
+      "name": "Burj Khalifa At the Top (124th Floor)",
+      "estimated_cost": 46.0,
+      "duration_hours": 1.5,
+      "category": "landmark",
+      "data_source": "mock"
+    },
+    {
+      "name": "Dubai Mall & Aquarium",
+      "estimated_cost": 33.0,
+      "duration_hours": 3.0,
+      "category": "shopping",
+      "data_source": "mock"
+    },
+    {
+      "name": "Desert Safari with BBQ Dinner",
+      "estimated_cost": 65.0,
+      "duration_hours": 6.0,
+      "category": "adventure",
+      "data_source": "mock"
+    },
+    {
+      "name": "Dubai Creek & Gold Souk Tour",
+      "estimated_cost": 5.0,
+      "duration_hours": 2.5,
+      "category": "culture",
+      "data_source": "mock"
+    },
+    {
+      "name": "JBR Beach & The Walk",
+      "estimated_cost": 0.0,
+      "duration_hours": 3.0,
+      "category": "beach",
+      "data_source": "mock"
+    }
+  ],
+  "data_source": "mock"
+}

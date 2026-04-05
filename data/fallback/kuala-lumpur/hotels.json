@@ -1,0 +1,48 @@
+{
+  "city": "Kuala Lumpur",
+  "checkin_date": "2025-03-15",
+  "checkout_date": "2025-03-22",
+  "options": [
+    {
+      "name": "BackHome KL",
+      "star_rating": 2,
+      "price_per_night": 22.0,
+      "total_cost": 154.0,
+      "currency": "USD",
+      "location": "Chinatown, Kuala Lumpur",
+      "amenities": ["wifi", "kitchen", "lounge"],
+      "data_source": "mock"
+    },
+    {
+      "name": "Impiana KLCC Hotel",
+      "star_rating": 3,
+      "price_per_night": 60.0,
+      "total_cost": 420.0,
+      "currency": "USD",
+      "location": "KLCC, near Petronas Towers",
+      "amenities": ["wifi", "pool", "spa", "restaurant"],
+      "data_source": "mock"
+    },
+    {
+      "name": "Traders Hotel Kuala Lumpur",
+      "star_rating": 4,
+      "price_per_night": 95.0,
+      "total_cost": 665.0,
+      "currency": "USD",
+      "location": "KLCC, Petronas Towers view",
+      "amenities": ["wifi", "pool", "gym", "restaurant", "sky bar"],
+      "data_source": "mock"
+    },
+    {
+      "name": "Mandarin Oriental KL",
+      "star_rating": 5,
+      "price_per_night": 200.0,
+      "total_cost": 1400.0,
+      "currency": "USD",
+      "location": "KLCC Park, Kuala Lumpur",
+      "amenities": ["wifi", "pool", "spa", "restaurant", "gym", "concierge"],
+      "data_source": "mock"
+    }
+  ],
+  "data_source": "mock"
+}

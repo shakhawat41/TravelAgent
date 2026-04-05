@@ -1,0 +1,18 @@
+{
+  "city": "Kuala Lumpur",
+  "currency": "USD",
+  "daily_estimates": {
+    "budget": 10.0,
+    "moderate": 25.0,
+    "premium": 60.0
+  },
+  "sample_prices": [
+    {"item": "Hawker stall nasi lemak", "price": 1.5},
+    {"item": "Kopitiam coffee and roti canai", "price": 2.0},
+    {"item": "Casual restaurant lunch", "price": 5.0},
+    {"item": "Mid-range dinner", "price": 15.0},
+    {"item": "Fine dining dinner", "price": 40.0},
+    {"item": "Fresh fruit juice", "price": 1.5}
+  ],
+  "data_source": "mock"
+}

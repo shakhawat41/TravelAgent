@@ -1,0 +1,48 @@
+{
+  "city": "Toronto",
+  "checkin_date": "2025-03-15",
+  "checkout_date": "2025-03-22",
+  "options": [
+    {
+      "name": "HI Toronto Hostel",
+      "star_rating": 2,
+      "price_per_night": 45.0,
+      "total_cost": 315.0,
+      "currency": "USD",
+      "location": "Church & Wellesley, Downtown Toronto",
+      "amenities": ["wifi", "kitchen", "laundry"],
+      "data_source": "mock"
+    },
+    {
+      "name": "Chelsea Hotel Toronto",
+      "star_rating": 3,
+      "price_per_night": 135.0,
+      "total_cost": 945.0,
+      "currency": "USD",
+      "location": "Yonge-Dundas, Downtown Toronto",
+      "amenities": ["wifi", "pool", "fitness", "breakfast"],
+      "data_source": "mock"
+    },
+    {
+      "name": "Delta Hotels by Marriott Toronto",
+      "star_rating": 4,
+      "price_per_night": 195.0,
+      "total_cost": 1365.0,
+      "currency": "USD",
+      "location": "Metro Convention Centre, Downtown Toronto",
+      "amenities": ["wifi", "pool", "spa", "restaurant", "gym"],
+      "data_source": "mock"
+    },
+    {
+      "name": "Fairmont Royal York",
+      "star_rating": 5,
+      "price_per_night": 320.0,
+      "total_cost": 2240.0,
+      "currency": "USD",
+      "location": "Union Station, Downtown Toronto",
+      "amenities": ["wifi", "pool", "spa", "restaurant", "gym", "concierge", "valet"],
+      "data_source": "mock"
+    }
+  ],
+  "data_source": "mock"
+}

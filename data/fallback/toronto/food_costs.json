@@ -1,0 +1,18 @@
+{
+  "city": "Toronto",
+  "currency": "USD",
+  "daily_estimates": {
+    "budget": 25.0,
+    "moderate": 55.0,
+    "premium": 120.0
+  },
+  "sample_prices": [
+    {"item": "Street food / food court meal", "price": 10.0},
+    {"item": "Casual restaurant lunch", "price": 18.0},
+    {"item": "Mid-range dinner", "price": 40.0},
+    {"item": "Fine dining dinner", "price": 85.0},
+    {"item": "Coffee", "price": 4.5},
+    {"item": "Beer (pint)", "price": 8.0}
+  ],
+  "data_source": "mock"
+}

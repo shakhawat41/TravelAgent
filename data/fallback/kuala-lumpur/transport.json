@@ -1,0 +1,30 @@
+{
+  "city": "Kuala Lumpur",
+  "options": [
+    {
+      "mode": "public_transport",
+      "estimated_daily_cost": 3.0,
+      "description": "LRT, MRT, Monorail with Touch 'n Go card. Very affordable.",
+      "airport_transfer_cost": 12.0,
+      "currency": "USD",
+      "data_source": "mock"
+    },
+    {
+      "mode": "taxi",
+      "estimated_daily_cost": 15.0,
+      "description": "Grab ride-hailing is the most popular option, very affordable",
+      "airport_transfer_cost": 18.0,
+      "currency": "USD",
+      "data_source": "mock"
+    },
+    {
+      "mode": "rental_car",
+      "estimated_daily_cost": 30.0,
+      "description": "Economy car rental, parking available but traffic congestion common",
+      "airport_transfer_cost": 0.0,
+      "currency": "USD",
+      "data_source": "mock"
+    }
+  ],
+  "data_source": "mock"
+}

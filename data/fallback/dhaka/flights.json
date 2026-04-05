@@ -1,0 +1,49 @@
+{
+  "origin": "JFK",
+  "destination": "Dhaka",
+  "departure_date": "2025-03-15",
+  "return_date": "2025-03-22",
+  "options": [
+    {
+      "airline": "Biman Bangladesh Airlines",
+      "departure_time": "2025-03-15T21:00:00+00:00",
+      "arrival_time": "2025-03-16T18:30:00+00:00",
+      "price": 750.0,
+      "currency": "USD",
+      "stops": 1,
+      "duration_minutes": 1290,
+      "data_source": "mock"
+    },
+    {
+      "airline": "Emirates",
+      "departure_time": "2025-03-15T22:00:00+00:00",
+      "arrival_time": "2025-03-16T20:00:00+00:00",
+      "price": 680.0,
+      "currency": "USD",
+      "stops": 1,
+      "duration_minutes": 1320,
+      "data_source": "mock"
+    },
+    {
+      "airline": "Qatar Airways",
+      "departure_time": "2025-03-15T20:30:00+00:00",
+      "arrival_time": "2025-03-16T19:00:00+00:00",
+      "price": 620.0,
+      "currency": "USD",
+      "stops": 1,
+      "duration_minutes": 1350,
+      "data_source": "mock"
+    },
+    {
+      "airline": "Turkish Airlines",
+      "departure_time": "2025-03-15T19:00:00+00:00",
+      "arrival_time": "2025-03-16T17:30:00+00:00",
+      "price": 560.0,
+      "currency": "USD",
+      "stops": 1,
+      "duration_minutes": 1350,
+      "data_source": "mock"
+    }
+  ],
+  "data_source": "mock"
+}

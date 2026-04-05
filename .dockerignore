@@ -1,0 +1,65 @@
+# Git
+.git
+.gitignore
+
+# IDE
+.vscode
+.idea
+.kiro
+*.swp
+*.swo
+
+# Python
+__pycache__
+*.pyc
+*.pyo
+*.egg-info
+.eggs
+dist
+build
+*.egg
+.mypy_cache
+.pytest_cache
+.ruff_cache
+htmlcov
+.coverage
+
+# Virtual environments
+venv
+.venv
+env
+
+# Frontend (built separately in its own Dockerfile)
+frontend/node_modules
+frontend/dist
+frontend/.vite
+
+# Docker
+docker-compose.yml
+docker-compose.override.yml
+Dockerfile
+frontend/Dockerfile
+
+# Documentation
+docs/
+*.md
+!requirements.txt
+LICENSE
+
+# Tests (not needed in production image)
+tests/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Data exports (generated at runtime)
+data/exports/
+
+# Specs
+.kiro/

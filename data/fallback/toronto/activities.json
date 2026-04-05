@@ -1,0 +1,42 @@
+{
+  "city": "Toronto",
+  "interests": ["history", "culture", "nature", "food"],
+  "activities": [
+    {
+      "name": "CN Tower Observation Deck",
+      "estimated_cost": 32.0,
+      "duration_hours": 1.5,
+      "category": "landmark",
+      "data_source": "mock"
+    },
+    {
+      "name": "Royal Ontario Museum",
+      "estimated_cost": 18.0,
+      "duration_hours": 2.5,
+      "category": "museum",
+      "data_source": "mock"
+    },
+    {
+      "name": "Kensington Market Walking Tour",
+      "estimated_cost": 0.0,
+      "duration_hours": 2.0,
+      "category": "culture",
+      "data_source": "mock"
+    },
+    {
+      "name": "Toronto Islands Ferry & Park",
+      "estimated_cost": 8.5,
+      "duration_hours": 3.0,
+      "category": "nature",
+      "data_source": "mock"
+    },
+    {
+      "name": "St. Lawrence Market Food Tour",
+      "estimated_cost": 25.0,
+      "duration_hours": 2.0,
+      "category": "food",
+      "data_source": "mock"
+    }
+  ],
+  "data_source": "mock"
+}

@@ -1,0 +1,18 @@
+{
+  "city": "Dubai",
+  "currency": "USD",
+  "daily_estimates": {
+    "budget": 20.0,
+    "moderate": 50.0,
+    "premium": 120.0
+  },
+  "sample_prices": [
+    {"item": "Shawarma / cafeteria meal", "price": 5.0},
+    {"item": "Casual restaurant lunch", "price": 15.0},
+    {"item": "Mid-range dinner", "price": 35.0},
+    {"item": "Fine dining dinner", "price": 80.0},
+    {"item": "Arabic coffee", "price": 4.0},
+    {"item": "Fresh juice", "price": 3.5}
+  ],
+  "data_source": "mock"
+}

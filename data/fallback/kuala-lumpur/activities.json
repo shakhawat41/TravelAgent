@@ -1,0 +1,42 @@
+{
+  "city": "Kuala Lumpur",
+  "interests": ["culture", "nature", "food", "history"],
+  "activities": [
+    {
+      "name": "Petronas Twin Towers Skybridge & Observation Deck",
+      "estimated_cost": 17.0,
+      "duration_hours": 1.5,
+      "category": "landmark",
+      "data_source": "mock"
+    },
+    {
+      "name": "Batu Caves Temple Complex",
+      "estimated_cost": 0.0,
+      "duration_hours": 2.5,
+      "category": "culture",
+      "data_source": "mock"
+    },
+    {
+      "name": "Jalan Alor Street Food Experience",
+      "estimated_cost": 8.0,
+      "duration_hours": 2.0,
+      "category": "food",
+      "data_source": "mock"
+    },
+    {
+      "name": "KL Bird Park",
+      "estimated_cost": 14.0,
+      "duration_hours": 2.5,
+      "category": "nature",
+      "data_source": "mock"
+    },
+    {
+      "name": "Islamic Arts Museum Malaysia",
+      "estimated_cost": 3.0,
+      "duration_hours": 1.5,
+      "category": "museum",
+      "data_source": "mock"
+    }
+  ],
+  "data_source": "mock"
+}

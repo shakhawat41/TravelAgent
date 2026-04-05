@@ -1,0 +1,48 @@
+{
+  "city": "Dhaka",
+  "checkin_date": "2025-03-15",
+  "checkout_date": "2025-03-22",
+  "options": [
+    {
+      "name": "Hotel 71",
+      "star_rating": 2,
+      "price_per_night": 35.0,
+      "total_cost": 245.0,
+      "currency": "USD",
+      "location": "Gulshan, Dhaka",
+      "amenities": ["wifi", "restaurant"],
+      "data_source": "mock"
+    },
+    {
+      "name": "Lakeshore Hotel Dhaka",
+      "star_rating": 3,
+      "price_per_night": 60.0,
+      "total_cost": 420.0,
+      "currency": "USD",
+      "location": "Banani, near Gulshan Lake",
+      "amenities": ["wifi", "restaurant", "gym", "lake_view"],
+      "data_source": "mock"
+    },
+    {
+      "name": "Le Meridien Dhaka",
+      "star_rating": 4,
+      "price_per_night": 95.0,
+      "total_cost": 665.0,
+      "currency": "USD",
+      "location": "Nikunja, near Airport",
+      "amenities": ["wifi", "pool", "spa", "restaurant", "gym"],
+      "data_source": "mock"
+    },
+    {
+      "name": "Pan Pacific Sonargaon Dhaka",
+      "star_rating": 5,
+      "price_per_night": 130.0,
+      "total_cost": 910.0,
+      "currency": "USD",
+      "location": "Motijheel, Central Dhaka",
+      "amenities": ["wifi", "pool", "spa", "restaurant", "gym", "concierge", "heritage"],
+      "data_source": "mock"
+    }
+  ],
+  "data_source": "mock"
+}
